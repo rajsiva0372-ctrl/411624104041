@@ -1,0 +1,45 @@
+nav{
+    display: flex;
+    flex-direction: column;
+}
+@media(max-width : 600px){
+    nav{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+}
+
+
+img {
+  height: 500px;
+  width: 500px;
+  border-radius: 50px;
+}
+video {
+  padding: 30px;
+  width: 50%;
+  height: 500px;
+  background-color: skyblue;
+}
+button {
+  padding: 10px;
+  background-color: skyblue;
+  margin: 10px;
+}
+button:hover {
+  background-color: white;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+@media (max-width: 600px) {
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+html code
